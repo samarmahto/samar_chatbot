@@ -1,0 +1,10 @@
+.chat-message-user{
+    display:flex;
+    justify-content:end;
+    font-size: 8px;
+    max-width: 285px;
+}
+.chat-message-robot{
+  font-size: 8px;
+  max-width: 200px;
+}
